@@ -416,6 +416,14 @@ p { margin: 0; }
   font-size: 14px;
   color: var(--text-dim);
 }
+/* Photo credit */
+.photo-credit {
+  padding-bottom: 24px;
+  font-size: 13px;
+  color: var(--text-faint);
+}
+.photo-credit a { color: var(--text-dim); }
+.photo-credit a:hover { color: var(--accent); }
 
 /* ---------- Compact About + Recent work ---------- */
 /* Paste at the end of styles.css */
