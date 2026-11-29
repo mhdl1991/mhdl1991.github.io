@@ -181,6 +181,24 @@ p { margin: 0; }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
+.hero-bg {
+  background:
+    linear-gradient(rgba(11, 18, 32, 0.80), rgba(11, 18, 32, 0.95)),
+    url("images/hero.webp") center / cover no-repeat;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+/* Smaller file for phones */
+@media (max-width: 720px) {
+  .hero-bg {
+    background:
+      linear-gradient(rgba(11, 18, 32, 0.85), rgba(11, 18, 32, 0.95)),
+      url("images/hero-mobile.webp") center / cover no-repeat;
+  }
+}
+
+
+
 /* Terminal card */
 .terminal {
   background: var(--surface);
