@@ -184,7 +184,7 @@ p { margin: 0; }
 .hero-bg {
   background:
     linear-gradient(rgba(11, 18, 32, 0.80), rgba(11, 18, 32, 0.95)),
-    url("images/hero.webp") center / cover no-repeat;
+    url("images/hero.png") center / cover no-repeat;
   border-bottom: 1px solid var(--border-soft);
 }
 
@@ -193,7 +193,7 @@ p { margin: 0; }
   .hero-bg {
     background:
       linear-gradient(rgba(11, 18, 32, 0.85), rgba(11, 18, 32, 0.95)),
-      url("images/hero-mobile.webp") center / cover no-repeat;
+      url("images/hero-mobile.png") center / cover no-repeat;
   }
 }
 
